@@ -1,0 +1,21 @@
+# Downloaded match files and temporary downloads
+open_data_cache/
+*.part
+
+# Notebook checkpoints and Python caches
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+
+# Local environments and settings
+.venv/
+venv/
+.env
+.DS_Store
+Thumbs.db
+
+# Private project inputs and large model files
+*.parquet
+*.nc
+*.pkl
+*.pickle

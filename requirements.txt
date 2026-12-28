@@ -1,0 +1,12 @@
+# Versions used for the saved outputs (Python 3.12.14).
+# Install a Jupyter-compatible editor separately if needed.
+numpy==2.3.5
+pandas==2.2.3
+matplotlib==3.10.8
+scikit-learn==1.8.0
+scipy==1.17.0
+pymc==5.28.5
+arviz==0.23.4
+
+# GIF animation export (MP4 also requires the external ffmpeg program).
+Pillow>=11,<14

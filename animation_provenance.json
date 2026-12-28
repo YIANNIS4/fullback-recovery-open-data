@@ -1,0 +1,17 @@
+{
+  "source_revision": "4340d274572876239c154c90bc507a9b3250a656",
+  "match_id": 1874553,
+  "episode_id": "1874553_8_540",
+  "player_id": 23925,
+  "player_name": "R. Kitto",
+  "t0_frame": 31689,
+  "ending_frame": 31811,
+  "duration_s": 12.2,
+  "start_gap_m": 25.784999999999997,
+  "end_gap_m": 6.272500000000001,
+  "frames": 123,
+  "missing_frames": 0,
+  "selection": "First measurable regain lasting 5\u201315 s in match/frame/player order; selected for clear ending, not gap size",
+  "endpoint_checks": "Start/end gaps agree to 1e-8 m",
+  "source_tracking_sha256": "ea97f58f8eaad925feaeacc6395ec24860dd80027af8a89450276adebd29d265"
+}
